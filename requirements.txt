@@ -1,0 +1,15 @@
+
+langchain>=0.2.0
+langchain-openai
+langgraph
+python-dotenv
+
+
+pydantic>=2.0
+colorama
+
+# --- RAG 检索引擎核心库 ---
+faiss-cpu                  # 极其高效的本地 C++ 向量引擎
+rank_bm25                  # 稀疏关键词检索引擎
+jieba                      # 中文分词利器 (BM25 必备)
+sentence-transformers      # 本地加载 BGE 嵌入模型的框架
